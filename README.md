@@ -1,3 +1,5 @@
+## It is to be noted that this project is submitted only upto "version 0.7". Anything after that is not a part of the college project.
+
 ## Hostel Management WebApp using django
 
 ### Pre-requisite: ``git, python``
@@ -5,7 +7,7 @@
 ## Quick start
 1. Install app.
 	```bash
-	pip install django-hstl
+	pip install django-hstl==0.7
 	```
 1. Modify settings.py such that
 	```python
@@ -55,7 +57,7 @@
 	```
 1. Install app.
 	```bash
-	pip install django-hstl
+	pip install django-hstl==0.7
 	```
 1. Create a django project
 	```bash
